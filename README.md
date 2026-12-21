@@ -11,7 +11,6 @@ Analysis scripts for the study of germline-restricted chromosomes and germline-s
 | Noncoding similarity, synonymous divergence and a pseudogene search example | [divergence](divergence/README.md) | 2 |
 | Abundant 31-mers and the repeat catalogue | [repeats](repeats/README.md) | 3 |
 | Gene trees, lineage assignments, local synteny and GO enrichment checks | [phylogeny](phylogeny/README.md) | 4 |
-| Testis–ovary differential expression, co-expression and alternative splicing | [expression](expression/README.md) | 5, 6 |
 
 ## Using the scripts
 
