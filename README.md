@@ -11,6 +11,7 @@ Analysis scripts for the study of germline-restricted chromosomes and germline-s
 | Noncoding similarity, synonymous divergence and a pseudogene search example | [divergence](divergence/README.md) | 2 |
 | Abundant 31-mers and the repeat catalogue | [repeats](repeats/README.md) | 3 |
 | Gene trees, lineage assignments, local synteny and GO enrichment checks | [phylogeny](phylogeny/README.md) | 4 |
+| Weighted gene co-expression network analysis (WGCNA) and module enrichment | [expression](expression/README.md) | 5C–F |
 
 ## Using the scripts
 
